@@ -1,0 +1,16 @@
+﻿syntax = "proto3";
+
+package ProtobufLearning.customer;
+option csharp_namespace = "ProtobufLearning.Customer";
+
+message Customer {
+  string id   = 1;
+  string name = 2;
+  int32  age  = 3;
+
+  oneof contact {
+    string email = 4;
+    string phone = 5;
+  }
+  string AdditionalInfo = 6;
+}
